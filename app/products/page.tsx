@@ -13,6 +13,7 @@ export default function ProductsPage() {
           Our Products
         </h1>
 
+ 
         <p className="mx-auto mt-5 max-w-xl leading-7 text-gray-500">
           Explore our collection of premium electronics
           designed to improve your everyday life.

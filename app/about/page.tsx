@@ -28,7 +28,7 @@ export default function About() {
             Explore Our Products →
           </Link>
         </div>
-
+ 
         <img
           src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000"
           alt="Modern workspace"
