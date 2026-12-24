@@ -11,6 +11,7 @@ const links = [
 
 export default function Navbar() {
   return (
+
     <header className="fixed top-0 z-50 w-full border-b border-white/10 bg-[#080D18]/85 backdrop-blur-xl">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
 
